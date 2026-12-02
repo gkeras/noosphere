@@ -7,7 +7,7 @@ When a story gets a spec, append `(spec: specs/YYYY-MM-DD-name)`. Tick it when m
 
 The thinnest end-to-end slice: app boots, user can add a work and see it.
 
-- [ ] As a user, I want to add a new work with its title and author, so that I can start building my library.
+- [ ] As a user, I want to add a new work with its title and author, so that I can start building my library. (spec: specs/2026-11-19-add-new-work)
 - [ ] As a user, I want to see a list of all my works, so that I can browse what I have.
 - [ ] As a user, I want to view a work's details and its author, so that I can see everything about it in one place.
 
